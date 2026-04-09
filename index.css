@@ -1,0 +1,27 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#navbar{
+    border: 2px solid black;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    
+   
+    
+}
+.im{
+    size: 100px ; 
+    height: 100px;
+}
+.list{
+   
+    justify-content: space-between;
+   display: flex;
+   gap: 70px;
+   
+}
